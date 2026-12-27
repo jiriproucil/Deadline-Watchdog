@@ -14,7 +14,13 @@ The app opens in your browser and runs on your own computer. You can manage dead
 
 *See which documents have expired and which ones need renewing soon.*
 
-### First launch
+### Download and run
+
+Extract the entire [Windows x64 ZIP](https://github.com/jiriproucil/Deadline-Watchdog/releases/latest/download/Deadline-Watchdog-Windows-x64.zip) to a writable folder and run `DeadlineWatchdog.exe`. Python and pypdf are included. Keep the console open while you use the app. Press Ctrl+C to stop it. Back up the `data` folder before updating.
+
+You may download, install and use the released program free of charge for personal and professional purposes, including commercial work. This permission excludes modification and redistribution. All other rights are reserved. Third-party components retain their own licenses.
+
+### Run from source
 
 1. Install [Python](https://www.python.org/downloads/) 3.9 or later. On Windows, select **Add python.exe to PATH** in the installer.
 2. In the application repository, choose **Code → Download ZIP**. Extract the archive to a writable folder and open the folder containing `watchdog.py`.
@@ -78,7 +84,13 @@ Aplikace se otevírá v prohlížeči a pracuje přímo na vašem počítači. K
 
 *V přehledu hned poznáte, co už vypršelo a co bude brzy potřeba obnovit.*
 
-### První spuštění
+### Stažení a spuštění
+
+Rozbalte celý [ZIP pro Windows x64](https://github.com/jiriproucil/Deadline-Watchdog/releases/latest/download/Deadline-Watchdog-Windows-x64.zip) do zapisovatelné složky a spusťte `DeadlineWatchdog.exe`. Python i pypdf jsou součástí balíčku. Během práce nechte konzoli otevřenou. Program ukončíte stiskem Ctrl+C. Před aktualizací zálohujte složku `data`.
+
+Vydaný program si můžete zdarma stáhnout, nainstalovat a používat pro osobní i pracovní účely včetně komerční práce. Povolení nezahrnuje úpravy ani další šíření programu. Ostatní práva zůstávají vyhrazena. Pro součásti třetích stran platí jejich vlastní licence.
+
+### Spuštění ze zdrojů
 
 1. Nainstalujte [Python](https://www.python.org/downloads/) 3.9 nebo novější. Ve Windows při instalaci zaškrtněte **Add python.exe to PATH**.
 2. V repozitáři programu zvolte **Code → Download ZIP**. Archiv rozbalte do složky, do které můžete zapisovat. Otevřete složku se souborem `watchdog.py`.
